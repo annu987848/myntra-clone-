@@ -1,0 +1,300 @@
+/* Basic reset */
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    .slider2 {
+        gap: 0;
+
+    }
+
+
+}
+
+.right {
+    display: flex;
+    align-items: center;
+}
+
+.right ul {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+    /* clean gap */
+}
+
+.right menu li {
+    font-size: 12px;
+    font-weight: 600;
+    color: #282c3f;
+    cursor: pointer;
+}
+
+
+
+header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background: white;
+    /* important */
+    z-index: 1000;
+    /* so header stays above everything */
+    border-bottom: 1px solid #eaeaea;
+    /* optional like Myntra */
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 4, rgba(51, 51, 51, 0.1) 0px 0px 0px 3px;
+
+}
+
+.search-box {
+    padding: 10px 16px;
+    font-size: 14px;
+    border: 1px solid #c8c8c8;
+    border-radius: 4px;
+    background: #f5f5f6;
+    width: 250px;
+    margin: 0 30px;
+}
+
+.search-box:focus {
+    border-color: #ff3f6c;
+    background: white;
+}
+
+.search-box::placeholder {
+    color: #696e79;
+}
+
+.mx-2 {
+    margin-left: 8px;
+    margin-right: 8px;
+    font-size: 10px;
+    font-weight: 600;
+    color: #282c3f;
+}
+
+.search-bar {
+    width: 400px;
+    gap: 15px;
+    margin: 0 25px;
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    background-color: #f5f5f6;
+    /* Like Myntra */
+    transition: all 0.2s ease;
+}
+
+.search-bar input::placeholder {
+    color: #696e79;
+    /* Myntra placeholder color */
+    font-size: 14px;
+}
+
+.search-bar input:focus {
+    border-color: #ff3f6c;
+    /* Myntra pink highlight */
+    background-color: white;
+}
+
+.box {
+    background: white;
+    margin: 6px;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+
+
+
+
+
+.container {
+    margin: 10px;
+    padding: 0 10vw;
+    display: flex;
+
+
+
+
+
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    padding: 0 5px;
+    margin: 0;
+    gap: 20px;
+}
+
+/* Flex utilities */
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+/* Logo styling */
+.logo {
+    width: 60px;
+    height: auto;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+
+/* Navigation menu */
+.menu {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 25px;
+
+}
+
+/* Hover effect like Myntra */
+.menu li {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: #282c3f;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    width: auto;
+    padding-bottom: 8px;
+    gap: 25px;
+}
+
+.menu li:hover {
+    border-bottom: 3px solid #f54e77;
+    padding-bottom: 4px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #fff;
+
+}
+
+.container-section {
+    background: #f5f0f0;
+    height: 100vh;
+    overflow-y: auto;
+
+
+}
+
+.container-section img {
+    width: 100%;
+    height: auto;
+    margin-top: 0px;
+
+    .slider {
+        width: 100%;
+        height: auto;
+        overflow: hidden;
+        position: relative;
+
+        border-radius: 8px;
+        display: block;
+    }
+
+}
+
+.slides {
+    display: flex;
+
+    width: 100%;
+    height: auto;
+    transition: transform 0.5s ease-in-out;
+    gap: 0px;
+    width: 800px;
+    flex-shrink: 0;
+
+
+
+}
+
+.myntra-footer {
+    background: #f9f9f9;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-top {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-col h3 {
+    font-size: 14px;
+    color: #282c3f;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin: 6px 0;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #696b79;
+    font-size: 14px;
+}
+
+.footer-col ul li a:hover {
+    color: #282c3f;
+}
+
+.app-section img {
+    width: 130px;
+    margin-right: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.social-title {
+    margin-top: 20px;
+}
+
+.social-icons img {
+    width: 35px;
+    margin-right: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px 0;
+    border-top: 1px solid #eaeaec;
+    color: #94969f;
+    font-size: 14px;
+}
