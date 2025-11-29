@@ -1,0 +1,16 @@
+let index = 0;
+const slides = document.querySelectorAll(".slide");
+
+function autoSlide() {
+    index++;
+    if (index >= slides.length) {
+        index = 0;
+    }
+    document.querySelector(".slides").style.transform =
+        `translateX(${-index * 800}px)`;
+}
+
+setInterval(autoSlide, 3000); // Auto slide every 3 sec
+window.onload = function () {
+    autoSlide();
+}
